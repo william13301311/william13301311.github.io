@@ -194,5 +194,48 @@
             </div> <!-- END OF GRID -->
         </div>
     </section>
+
+    <script>
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function openDonation() {
+            // Replace with your actual PayPal donation link after setting it up at https://www.paypal.com/donate/buttons
+            window.open('https://www.paypal.com/donate?business=your@email.com&currency_code=USD', '_blank');
+        }
+
+        function openAffiliate(name) {
+            let url = '';
+            switch (name) {
+                case 'fiverr':
+                    url = 'https://www.fiverr.com/join';
+                    break;
+                case 'swagbucks':
+                    url = 'https://www.swagbucks.com/register';
+                    break;
+                case 'redbubble':
+                    url = 'https://www.redbubble.com/signup';
+                    break;
+                case 'amazon':
+                    url = 'https://affiliate-program.amazon.com/';
+                    break;
+                case 'tubebuddy':
+                    url = 'https://www.tubebuddy.com/pricing';
+                    break;
+                case 'gumroad':
+                    url = 'https://app.gumroad.com/signup';
+                    break;
+            }
+            if (url) {
+                window.open(url, '_blank');
+            } else {
+                alert('Affiliate link not found for ' + name);
+            }
+        }
+    </script>
 </body>
 </html>
